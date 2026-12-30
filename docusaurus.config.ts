@@ -1,11 +1,12 @@
-import {themes as prismThemes} from 'prism-react-renderer';
-import type {Config} from '@docusaurus/types';
+import { themes as prismThemes } from 'prism-react-renderer';
+import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 // our search keys
 const appKey = process.env.ALGOLIA_APP_KEY;
 const appID = process.env.ALGOLIA_APPID;
-const indexName = process.env.ALGOLIA_INDEX_NAME
+const indexName = process.env.ALGOLIA_INDEX_NAME;
+const isDev = process.env.NODE_ENV === "development";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -17,6 +18,7 @@ const config: Config = {
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
+    faster: true, // Enable all the improvements that will be part of Docusaurus v4
   },
 
   // Set the production url of your site here
@@ -100,7 +102,9 @@ const config: Config = {
     },
 
 
-    algolia: {
+    algolia: isDev
+    ? undefined
+    : {
       // The application ID provided by Algolia
       appId: appID,
       apiKey: appKey,
@@ -126,6 +130,7 @@ const config: Config = {
       logo: {
         alt: 'SparkFun Logo',
         src: '.icons/sparkfun.svg',
+        // srcDark: '.icons/sparkfun-dark.svg',
       },
       items: [
         {
