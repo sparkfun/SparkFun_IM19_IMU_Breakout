@@ -66,6 +66,19 @@ const config: Config = {
   ],
 
 
+  scripts: [
+    // String format.
+    // 'https://ajax.googleapis.com/ajax/libs/model-viewer/4.2.0/model-viewer.min.js',
+    
+    // Object format.
+    {
+      src: 'https://ajax.googleapis.com/ajax/libs/model-viewer/4.2.0/model-viewer.min.js',
+      type: 'module',
+    //   async: true,
+    },
+  ],
+
+
   themeConfig: {
     // Replace with your project's social card
     image: 'img/banner-hookup_guide.png',

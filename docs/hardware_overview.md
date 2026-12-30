@@ -8,22 +8,48 @@ import Link from '@docusaurus/Link';
 
 
 ## Board Layout
-The SparkFun 9DoF IMU Breakout - IM19 features the following:
+The major components of the PCB are shown in the model below.
 
 
-<figure>
-![Layout](/img/hookup_guide/layout.png)
-<figcaption>Layout of the major components on the breakout board.</figcaption>
-</figure>
+<model-viewer src="3d_model/web_model.glb" poster="3d_model/poster.png" camera-controls tone-mapping="neutral" shadow-intensity="1" exposure="1" camera-orbit="0deg 60deg 0.09m" field-of-view="30deg" style={{height: '450px', width: '100%'}}>
+	<button class="Hotspot" slot="hotspot-1" data-position="0m 0.0032m 0m" data-normal="0m 0m 0m" data-visibility-attribute="visible" onClick={() => {window.location.href='#imu-position';}}>
+        <div class="HotspotAnnotation">IMU Origin</div>
+    </button>
+	<button class="Hotspot" slot="hotspot-2" data-position="0.00272m 0.0048m -0.00572m" data-normal="0m 0m 0m" data-visibility-attribute="visible" onClick={() => {window.location.href='#im19-attitude-module';}}>
+        <div class="HotspotAnnotation">IM19 Attitude Module</div>
+    </button>
+    <button class="Hotspot" slot="hotspot-3" data-position="0.01905m 0.003775m -0.011684m" data-normal="0m 0m 0m" data-visibility-attribute="visible" onClick={() => {window.location.href='#jst-connector';}}>
+        <div class="HotspotAnnotation">JST Connector</div>
+    </button>
+	<button class="Hotspot" slot="hotspot-4" data-position="-0.018288m 0.0034m 0.00889m" data-normal="0m 0m 0m" data-visibility-attribute="visible" onClick={() => {window.location.href='#usb-c-connector';}}>
+        <div class="HotspotAnnotation">USB-C Connector</div>
+    </button>
+	<button class="Hotspot" slot="hotspot-8" data-position="0.00635m 0.0016m -0.02032m" data-normal="0m 0m 0m" data-visibility-attribute="visible" onClick={() => {window.location.href='#uart-interfaces';}}>
+		<div class="HotspotAnnotation">IM19 - UART Interfaces</div>
+	</button>
+	<button class="Hotspot" slot="hotspot-12" data-position="0.00635m 0.0016m 0.02032m" data-normal="0m 0m 0m" data-visibility-attribute="visible">
+		<div class="HotspotAnnotation">IM19 - General I/O</div>
+	</button>
+</model-viewer>
 
 
-1. **[USB-C Connector](#usb-c-connector)**
+<details>
+<summary>Manipulate the 3D Model</summary>
+| Controls       | Mouse              | Touchscreen    |
+| :------------- | :----------------: | :------------: |
+| Zoom           | Scroll Wheel       | 2-Finger Pinch |
+| Rotate         | Left-Click & Drag  | 1-Finger Drag  |
+| Move/Translate | Right-Click & Drag | 2-Finger Drag  |
+</details>
+
+
+- **[USB-C Connector](#usb-c-connector)**
 :   The primary inteface for powering and interacting with the board
-1. **[IM19 Attitude Module](#im19-attitude-module)**
+- **[IM19 Attitude Module](#im19-attitude-module)**
 :   The Feyman IM19 Attitude Module
-1. **Header Pins**
+- **[Header Pins](#header-pins)**
 :   Exposes pins to [power the board](#power) and breaks out the [interfaces of the IM19 attitude module](#io-pins)
-1. **[JST Connector](#jst-connector)**
+- **[JST Connector](#jst-connector)**
 :   Exposes the `UART3` interface of the IM19 attitude module
 
 
