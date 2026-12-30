@@ -40,16 +40,18 @@ Repository Contents
 -------------------
 
 - **[/docs](/docs/)** - Online documentation files
-	- [/assets](/docs/assets/) - Assets files
-		- [/3d_model](/docs/assets/3d_model/) - 3D models for the board
-		- [/board_files](/docs/assets/board_files/) - Design files for the board
-			- [KiCad Design Files](/docs/assets/board_files/kicad_files.zip) (.zip)
-			- [Schematic](/docs/assets/board_files/schematic.pdf) (.pdf)
-			- [Dimensions](/docs/assets/board_files/dimensions.pdf) (.pdf)
-		- [/component_documentation](/docs/assets/component_documentation/) - Datasheets for hardware components
-		- [/img/hookup_guide](/docs/assets/img/hookup_guide/) - Images for hookup guide documentation - Hookup guide images for the board
-		- /Hardware - Hardware design files (.brd, .sch)
-			- /Production - Production files
+- **[/static](/static/)** - Assets for the online documentation
+	- [/3d_model](/static/3d_model/) - 3D models for the board
+	- [/board_files](/static/board_files/) - Design files for the board
+		- [KiCad Design Files](/static/board_files/kicad_files.zip) (.zip)
+		- [Schematic](/static/board_files/schematic.pdf) (.pdf)
+		- [Dimensions](/static/board_files/dimensions.pdf) (.pdf)
+	- [/component_documentation](/static/component_documentation/) - Datasheets for hardware components
+	- [/img/hookup_guide](/static/img/hookup_guide/) - Images for the hookup guide documentation
+		- Annotated images of the board
+		- Images of software
+- **[/Hardware](/Hardware/)** - Hardware design files (KiCad)
+	- [/Production](/Hardware/Production/) - Production files
 
 
 
