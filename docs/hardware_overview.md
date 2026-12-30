@@ -7,7 +7,56 @@ import Link from '@docusaurus/Link';
 
 
 
-## Board Layout
+## Design Files
+The following files are also available in the [**Product Resources**](resources.md) section of the hookup guide:
+
+
+- [Schematic](pathname:///board_files/schematic.pdf)
+- [KiCad Files](pathname:///board_files/kicad_files.zip)
+- [STEP File](pathname:///3d_model/cad_model.step)
+- [Board Dimensions](pathname:///board_files/dimensions.pdf): 1.70" x 1.70" (43.2mm x 43.2mm)
+
+
+
+### Board Dimensions
+The basic dimensions of the circuit board are illustrated in the drawing below; the listed measurements are in millimeters.
+
+
+<figure>
+![Board Dimensions](/board_files/dimensions.png)
+<figcaption>Dimensions of the PCB in millimeters.</figcaption>
+</figure>
+
+
+<details>
+<summary>Need More Dimensions?</summary>
+
+For more dimensions, users can download the [KiCad files](pathname:///board_files/kicad_files.zip) for this board. These files can be opened in KiCad and additional measurements can be made with the dimensions tool.
+
+
+:::note[KiCad Software]
+KiCad is a free, open-source computer-aided design (CAD) program for electronics. Click on the button below to download their software.
+
+
+<div style={{ display: 'flex', justifyContent: 'center' }}>
+[<Link className="button button--secondary button--medium">Download <SvgPrimaryKicad className="logo" style={{ height: '14px' }} /></Link>](https://www.kicad.org/download/)
+</div>
+:::
+
+
+:::note[Dimensions Tool]
+This video demonstrates how to utilize the dimensions tool in KiCad, to get additional measurements:
+
+
+<div style={{ display: 'flex', justifyContent: 'center' }}>
+<iframe width="500" height="281" src="https://www.youtube.com/embed/-eXuD8pkCYw" title="KiCad Dimension Tool" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+:::
+</details>
+
+
+
+### Board Layout
 The major components of the PCB are shown in the model below.
 
 
